@@ -31,6 +31,10 @@ offerings:
   - date: "November 11-14, 2026"
     country: "Ecuador"
     host: "Universidad San Francisco, Quito"
+    posts:
+      - date: 2026-12-05
+        title: "How I Found Dragons in Quito (and What CS Majors Should Do Now)"
+        url: "https://www.linkedin.com/pulse/how-i-found-dragons-quito-what-cs-majors-should-do-now-mor-naaman-lqatc/"
 
   - date: "January 25-27, 2027"
     country: "Philippines"
