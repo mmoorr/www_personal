@@ -1,5 +1,11 @@
 papers:
 
+  - title: "Generative AI search boosts perceived result quality regardless of the underlying information availability"
+    authors: "Marianne Aubin Le Quéré, Isabel Corpus, Stephen Dong, Mor Naaman"
+    preprint: "https://arxiv.org/abs/2612.08402"
+    year: "2026"
+    selected: y
+    
   - title: "Introducing AI to an Online Petition Platform Changed Outputs but not Outcomes"
     authors: "Isabel Corpus, Eric Gilbert, Allison Koenecke, Mor Naaman"
     venue: "Nature Human Behaviour"
